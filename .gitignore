@@ -4,3 +4,15 @@ dist/
 .claude/
 *.log
 public/__legacy/
+
+# Sensitive data & secrets (SSOT Auto-Sync Baseline)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*token*
+credentials*.json
